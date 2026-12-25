@@ -3,10 +3,13 @@ import showUser from './showUser'
 function Users({student}) {
   return (
     <>
-    {student.map((user)=>{
+    {/* {student.map((user)=>{
    return <showUser user={user}/>
-    })}
-   
+    })} */}
+   <showUser/>
+   <showUser/>
+   <showUser/>
+   <showUser/>
     </>
   )
 }

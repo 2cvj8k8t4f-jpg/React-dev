@@ -1,10 +1,14 @@
 import React from 'react'
-import StateEX1 from './StateEX1'
+import Defaultprop from './prop-event/Defaultprop'
+import Greeting from './prop-event/Greeting'
+
+
 
 function App() {
   return (
     <div>
-   <StateEX1kjahsdkjahskd/>
+  <Greeting firstname='Amrit' lastname='singh'/>
+  
     </div>
   )
 }
