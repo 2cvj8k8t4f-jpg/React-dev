@@ -1,14 +1,11 @@
 import React from 'react'
-import Defaultprop from './prop-event/Defaultprop'
-import Greeting from './prop-event/Greeting'
-
+import Counter from './Counter'
 
 
 function App() {
   return (
     <div>
-  <Greeting firstname='Amrit' lastname='singh'/>
-  
+   <Counter/> 
     </div>
   )
 }
