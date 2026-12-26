@@ -1,11 +1,13 @@
 import React from 'react'
-import Counter from './Counter'
+import UsingCallBack from './UsingCallBack'
+
 
 
 function App() {
+  
   return (
     <div>
-   <Counter/> 
+     <UsingCallBack/>
     </div>
   )
 }
