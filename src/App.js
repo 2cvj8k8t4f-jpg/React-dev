@@ -36,11 +36,18 @@ function IncreaseAge(id){
 
     }
 
-  
+function Delete(id){
+ setUser((previousState)=>{
+  return previousState.filter((detail)=>{
+       return (detail.id !== id)       
+  })
+ })   
+
+}
   return (
     <div>
-   <h1>State Ex1</h1>
-   <RealWorldEx1 users={user} increaseAge={IncreaseAge}/>
+   <h1 style={{textAlign:'center'}}>State Ex1</h1>
+   <RealWorldEx1 users={user} increaseAge={IncreaseAge} Delete={Delete}/>
     </div>
   )
 }
