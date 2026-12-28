@@ -1,9 +1,12 @@
 import React from 'react'
+import FormInput from './Forms/FormInput'
 
 
 function App() {
   return (
-    <div></div>
+    <div>
+      <FormInput/>
+    </div>
   )
 }
 
