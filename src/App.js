@@ -1,13 +1,13 @@
-import React from 'react'
-import FormInput from './Forms/FormInput'
-
+import React from "react";
+import FormInput from "./Forms/FormInput";
+import Radio from "./Forms/Radio";
 
 function App() {
   return (
     <div>
-      <FormInput/>
+      <Radio />
     </div>
-  )
+  );
 }
 
-export default App
+export default App;

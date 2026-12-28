@@ -21,7 +21,7 @@ function FormInput() {
           onChange={(e) => {
             SetUsername(e.target.value);
           }}
-        />{" "}
+        />
         <br />
         <label htmlFor="Password">Password</label>
         <input
@@ -33,6 +33,7 @@ function FormInput() {
           }}
         />
         <br />
+
         <button type="submit">Submit</button>
       </form>
     </div>
